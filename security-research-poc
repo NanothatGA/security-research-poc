@@ -1,0 +1,11 @@
+# 🛡️ Security Research & Proof-of-Concept (PoC) Lab
+
+Dépôt de recherche en cybersécurité, analyse de vulnérabilités et validation de correctifs maintenu par **Gilles-Arnaud Marceau (`dr.marceau` / `NanothatGA`)** — **G-A Globale Innovation**.
+
+> ⚠️ **Avertissement légal :** L'ensemble des scripts, charges utiles (*payloads*) et notes techniques contenus dans ce répertoire est strictement destiné à la recherche défensive, aux programmes de *Bug Bounty* autorisés (Bugcrowd, Google VRP) et aux tests en environnement de laboratoire isolé.
+
+## 📂 Structure du répertoire
+
+- **`/pocs`** : Scripts Python de reconnaissance passive, d'automatisation de tests d'injection et de validation de failles.
+- **`/advisories`** : Modèles structurés de rapports techniques pour la divulgation responsable (CVSS, impact, remédiation).
+- **`/payloads`** : Listes de vecteurs de test pour l'audit d'applications web et d'API.
